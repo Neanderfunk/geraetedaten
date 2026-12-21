@@ -180,8 +180,10 @@ gewöhnliches Skript für Cron: `werkzeug/preise-holen.py`.
   abgerufen über `preisvergleich.heise.de` (gleiche Seiten, sperrt nicht),
   30 s Abstand je Seite. Ein Lauf über alle Geräte dauert gut zwei Stunden
   und kostet keine Tokens.
-- **Regel (adorfer):** niedrigster Angebotspreis + 10 %, auf volle 10 €
-  aufgerundet. Angezeigt als „Neu ab ca. X € (Stand …)“; wer es günstiger
+- **Regel (adorfer, seit 21.12.2026):** niedrigster Angebotspreis ohne
+  Aufschlag, unter 80 € auf volle 5 € aufgerundet, ab 80 € auf volle 10 €
+  (29,00 € → 30 €, 81,50 € → 90 €). Bis 21.12.2026 galt: + 10 %, auf volle
+  10 € aufgerundet. Angezeigt als „Neu ab ca. X € (Stand …)“; wer es günstiger
   findet, freut sich.
 - **Kein Preis,** wenn die Seite weniger als 3 Angebote hat oder 0
   Angebote meldet. Restangebote ausgelaufener Geräte sind oft absurd teuer

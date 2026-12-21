@@ -6,7 +6,8 @@ Produktseite ueber preisvergleich.heise.de (gleiche Seiten wie Geizhals, sperrt 
 nimmt den niedrigsten Angebotspreis und schreibt eine eigene Datei preise.json. Die
 Geraetedaten bleiben unberuehrt: Preise veralten taeglich (schema/felder.md, "Handel").
 
-Regel (adorfer): niedrigster Preis + 10 %, auf volle 10 EUR aufgerundet. Angezeigt
+Regel (adorfer, seit 21.12.2026): niedrigster Preis ohne Aufschlag, unter 80 EUR auf
+volle 5 EUR aufgerundet, ab 80 EUR auf volle 10 EUR (bis 21.12.2026: + 10 %, volle 10 EUR). Angezeigt
 wird "neu ab ca. X EUR" mit Datum; wer es guenstiger findet, freut sich.
 
 Deckt ein Geizhals-Eintrag mehrere Hardware-Versionen oder teilen sich mehrere unserer
@@ -33,7 +34,8 @@ KEINE = re.compile(r'\b0 Angebote\b|keine Angebote|derzeit nicht lieferbar|Nicht
 
 
 def ca(preis):
-    return int(math.ceil(preis * 1.10 / 10.0) * 10)
+    schritt = 5 if preis < 80 else 10
+    return int(math.ceil(round(preis, 2) / schritt) * schritt)
 
 
 def versionszahl(img):
@@ -85,7 +87,7 @@ def main():
 
     heute = datetime.date.today().isoformat()
     aus = {'stand': heute, 'quelle': 'preisvergleich.heise.de (Geizhals)',
-           'regel': 'niedrigster Angebotspreis + 10 %, auf volle 10 EUR aufgerundet', 'geraete': {}}
+           'regel': 'niedrigster Angebotspreis, unter 80 EUR auf volle 5 EUR aufgerundet, ab 80 EUR auf volle 10 EUR', 'geraete': {}}
     zaehler = {'abgerufen': 0, 'mit_preis': 0, 'zu_wenig': 0, 'ohne_angebot': 0, 'layout_unklar': 0, 'fehler': 0}
     unklar = []
     gruppen = kandidaten()

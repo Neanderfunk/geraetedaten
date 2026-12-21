@@ -389,7 +389,7 @@
     var p = el('p', 'finder-kaufen');
     if (g.preis) {
       var pr = el('span', 'finder-preis', 'Neu ab ca. ' + g.preis + ' €');
-      pr.title = 'Niedrigster Angebotspreis bei Geizhals ' + String(g.preis_ab).replace('.', ',') + ' € plus etwa 10 %, aufgerundet; Stand ' +
+      pr.title = 'Niedrigster Angebotspreis bei Geizhals ' + String(g.preis_ab).replace('.', ',') + ' €, aufgerundet auf volle 5 € (ab 80 € auf volle 10 €); Stand ' +
         preiseStand + (g.preis_hinweis ? '. ' + g.preis_hinweis : '');
       p.appendChild(pr);
       p.appendChild(document.createTextNode(' (Stand ' + preiseStand + '). '));
