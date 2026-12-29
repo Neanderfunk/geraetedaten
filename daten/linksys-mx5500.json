@@ -1,0 +1,307 @@
+{
+ "image": "linksys-mx5500",
+ "modell": "Linksys MX5500",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+   "stand": "Commit 2024-10-07",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "qualcommax: ipq50xx: add support for Linksys MX2000 and MX5500"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "qualcommax: ipq50xx: add support for Linksys MX2000 and MX5500",
+   "text": "Add support for Linksys MX2000 (Atlas 6) and MX5500 (Atlas 6 Pro).\nThese devices are completely identical except for the secondary wifi\nchip used for 5Ghz: QCN6102 is used on MX2000 while QCN9024 is used\non MX5500\n\nSpeficiations:\n* SoC: Qualcomm IPQ5018 (64-bit dual-core ARM Cortex-A53 @ 1.0Ghz)\n* Memory: Winbond W634GU6NB-11 (512 MiB DDR3-933)\n* Serial Port: 3v3 TTL 115200n8\n* Wi-Fi: IPQ5018 (2x2 2.4 Ghz 802.11b/g/n/ax)\n* Wi-Fi: MX2000: QCN6102 (2x2:2 5 Ghz 802.11an/ac/ax)\n         MX5500: QCN9024 (4x4:4 5 Ghz 802.11an/ac/ax)\n* Ethernet: IPQ5018 integrated virtual switch connected to an external\n            QCA8337 switch (4 Ports 10/100/1000 GBASE-T)\n* Flash: Macronix MX35UF2GE4AD (256 MiB)\n* LEDs: 1x multi-color PWM LED\n* Buttons: 1x WPS (GPIO 27 Active Low)\n           1x Reset (GPIO 28 Acive Low)\n\nFlash instructions (in case of MX2000, else replace with MX5500 images):\n1. On OEM firmware, login to the device (typically at http://192.168.1.1) and click 'CA'\nin the bottom right corner -> Connectivity -> Manual Upgrade. Alternatively, browse to\nhttp://<router IP>/fwupdate.html.\nUpgrade firmware using openwrt-qualcommax-ipq50xx-linksys_mx2000-squashfs-factory.bin image.\nOptionally install on second partition, after first boot check actual partition:\nfw_printenv -n boot_part\nand install firmware on second partition using command in case of 2:\nmtd -r -e kernel -n write openwrt-qualcommax-ipq50xx-linksys_mx2000-squashfs-factory.bin kernel\nand in case of 1:\nmtd -r -e alt_kernel -n write openwrt-qualcommax-ipq50xx-linksys_mx2000-squashfs-factory.bin alt_kernel\n2. Installation using serial connection from OEM firmware (default login: root, password: admin):\nfw_printenv -n boot_part\nIn case of 2:\nflash_erase /dev/mtd12 0 0\nnandwrite -p /dev/mtd12 openwrt-qualcommax-ipq50xx-linksys_mx2000-squashfs-factory.bin\nor in case of 1:\nflash_erase /dev/mtd14 0 0\nnandwrite -p /dev/mtd14 openwrt-qualcommax-ipq50xx-linksys_mx2000-squashfs-factory.bin\nAfter first boot install firmware on second partition:\nmtd -r -e kernel -n write openwrt-qualcommax-ipq50xx-linksys_mx2000-squashfs-factory.bin kernel\nor:\nmtd -r -e alt_kernel -n write openwrt-qualcommax-ipq50xx-linksys_mx2000-squashfs-factory.bin alt_kernel\n3. Back to the OEM firmware.\nDownload firmware from OEM website:\nMX2000: https://support.linksys.com/kb/article/585-en/\nMX5500: https://support.linksys.com/kb/article/587-en/\nFrom serial or SSH:\nfw_printenv boot_part\nin case of 1:\nmtd -r -e alt_kernel -n write FW_MX2000_1.1.7.210469_prod.img alt_kernel\nelse in case of 2:\nmtd -r -e kernel -n write FW_MX2000_1.1.7.210469_prod.img kernel\n\nLink: https://github.com/openwrt/openwrt/pull/17182"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "Linksys",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "MX5500",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "andere_namen": [
+   {
+    "wert": "Atlas 6 Pro",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "Qualcomm IPQ5018",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_kerne": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_mhz": [
+   {
+    "wert": 1000,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 512,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_typ": [
+   {
+    "wert": "DDR3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 256,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NAND",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_chip": [
+   {
+    "wert": "Macronix MX35UF2GE4AD",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_chips": [
+   {
+    "wert": "Qualcomm IPQ5018 (2.4 GHz), Qualcomm QCN9024 (5 GHz)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_streams": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11a/n/ac/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_streams": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "switch": [
+   {
+    "wert": "Qualcomm QCA8337",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": false,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "Reset, WPS",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_pegel_v": [
+   {
+    "wert": 3.3,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_baud": [
+   {
+    "wert": "115200 8N1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "stock_firmware_url": [
+   {
+    "wert": "https://support.linksys.com/kb/article/587-en/",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "Hersteller-Oberfläche: „CA“ unten rechts, Connectivity, Manual Upgrade, oder http://<IP>/fwupdate.html, factory-Image hochladen; zweite Partition wahlweise per mtd",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "qualcommax/ipq50xx",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "linksys_mx5500",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/398f4a97378e2f645badc1aef3d0e9fd76f6665d",
+    "stand": "Commit 2024-10-07",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. "
+ }
+}

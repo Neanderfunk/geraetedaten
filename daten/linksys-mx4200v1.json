@@ -1,0 +1,287 @@
+{
+ "image": "linksys-mx4200v1",
+ "modell": "Linksys MX4200 v1",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+   "stand": "Commit 2024-01-03",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "ipq807x: add support for Linksys MX4200 V1 and V2"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "ipq807x: add support for Linksys MX4200 V1 and V2",
+   "text": "Linksys MX4200 is a 802.11ax Tri-band router/AP.\nSpecifications:\n* CPU: Qualcomm IPQ8174 Quad core Cortex-A53 1.4GHz\n* RAM: 512MB of DDR3\n* Storage: 512Mb NAND\n* Ethernet: 4x1G RJ45 ports (QCA8075)\n* WLAN:\n\t* 2.4GHz: Qualcomm QCN5024 2x2 802.11b/g/n/ax 574 Mbps PHY rate\n\t* 5GHz: Qualcomm QCN5054 2x2@80MHz or 2x2@160MHz 802.11a/b/g/n/ac/ax 2402 PHY rate\n\t* 5GHz: Qualcomm QCN5054 4x4@80MHz or 2x2@160MHz 802.11a/b/g/n/ac/ax 2402 PHY rate\n* LED-s:\n\t* RGB system led\n\n* Buttons: 1x Soft reset 1x WPS\n* Power: 12V DC Jack\n\nInstallation instructions:\nOpen Linksys Web UI - http://192.168.1.1/ca or http://10.65.1.1/ca depending on your setup.\nLogin with your admin password. The default password can be found on a sticker under the device.\nTo enter into the support mode, click on the “CA” link and the bottom of the page.\nOpen the “Connectivity” menu and upload the squash-factory image with the “Choose file” button.\nClick start. Ignore all the prompts and warnings by click “yes” in all the popups.\nThe Wifi radios are turned off by default. To configure the router, you will need to connect your computer to the LAN port of the device.\nThen you would need to write openwrt to the other partition for it to work\n- First Check booted partition\nfw_printenv -n boot_part\n\n- Then install Openwrt to the other partition if booted in slot 1:\nmtd -r -e alt_kernel -n write openwrt-qualcommax-ipq807x-linksys_mx4200v(X)-squashfs-factory.bin alt_kernel\n\n- If in slot 2:\nmtd -r -e kernel -n write openwrt-qualcommax-ipq807x-linksys_mx4200v(X)-squashfs-factory.bin kernel\n\nReplace (X) with your model version either 1 or 2\n\nReviewed-by: Robert Marko <robimarko@gmail.com>"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "Linksys",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "MX4200",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "hw_version": [
+   {
+    "wert": "v1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "Qualcomm IPQ8174",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_kerne": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_mhz": [
+   {
+    "wert": 1400,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 512,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_typ": [
+   {
+    "wert": "DDR3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 512,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NAND",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_chips": [
+   {
+    "wert": "Qualcomm QCN5024 (2.4 GHz), 2x Qualcomm QCN5054 (5 GHz)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_streams": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11a/n/ac/ax (zwei 5-GHz-Funkmodule)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_streams": [
+   {
+    "wert": "2 und 4",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_radios": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": false,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_buchse": [
+   {
+    "wert": "ja",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_spannung_v": [
+   {
+    "wert": 12,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "Reset, WPS",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "Hersteller-Oberfläche http://192.168.1.1/ca, Menü „Connectivity“, factory-Image hochladen; danach dasselbe Image per mtd auch auf die zweite Partition schreiben (kernel bzw. alt_kernel, je nach boot_part)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "qualcommax/ipq807x",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "linksys_mx4200v1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/46a2490e8f24a1ad47e53b0b4ee875fa3658f2c1",
+    "stand": "Commit 2024-01-03",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. Flash-Angabe im Commit \"512Mb NAND\"; als 512 MB übernommen."
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "image": "asus-lyra-mini-map-ac1300",
+ "modell": "ASUS Lyra Mini (MAP-AC1300)",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+   "stand": "Commit 2025-10-12",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "ipq40xx: add support for ASUS Lyra Mini (MAP-AC1300)"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "ipq40xx: add support for ASUS Lyra Mini (MAP-AC1300)",
+   "text": "The device is the little brother of the already supported ASUS Lyra but\nwith the flash configuration/layout of the RT-AC58U.\n\nHardware\n--------\nSOC:    Qualcomm IPQ4019\nFLASH:  2MB (Macronix MX25L1606E)\n        128MB (GigaDevice GD5F1GQ4UCYIG)\nRAM:    256MB (Nanya NT5CC128M16IP-DI)\nWIFI:   Qualcomm IPQ4019\nBT:     Atheros AR3012-BL3D\nETH:    1x WAN, 1x LAN\nLED:    1 RBG LED\nBTN:    WPS, Reset\nUART:   115200 8N1 (square pin = VCC) VCC-TX-RX-GND\n\nMAC addresses\n-------------\nLAN     2.4G + 1\nWAN     2.4G + 3\n2.4G    Label MAC (stored in factory offset 0x1006)\n5G      2.4G + 2 (stored in factory offset 0x5006)\n\nInstallation\n------------\nSSH\n---\n1. Reset the device, setup and enable SSH.\n2. Transfer initramfs.itb to /tmp on the device.\n3. SSH into the router, credentials are the same as in the web ui.\n4. Write initramfs to linux partition:\n   mtd-write -d linux -i initramfs.itb\n5. Reboot and wait for OpenWrt to boot.\n6. Transfer sysupgrade.bin to /tmp on the device.\n7. SSH into the router, user root, no pw.\n8. Delete jffs2 ubi partition:\n   ubirmvol /dev/ubi0 --name=jffs2\n9. Flash OpenWrt:\n   sysupgrade -n sysupgrade.bin\n\nLink: https://github.com/openwrt/openwrt/pull/20573"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "ASUS",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "Lyra Mini (MAP-AC1300)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "Qualcomm IPQ4019",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_kerne": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 256,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_chip": [
+   {
+    "wert": "Nanya NT5CC128M16IP-DI",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 128,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NAND",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_zusatz": [
+   {
+    "wert": "2 MB SPI-NOR (Macronix MX25L1606E)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_chip": [
+   {
+    "wert": "GigaDevice GD5F1GQ4UCYIG",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_chips": [
+   {
+    "wert": "Qualcomm IPQ4019",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "bluetooth": [
+   {
+    "wert": "Atheros AR3012-BL3D",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports": [
+   {
+    "wert": [
+     {
+      "name": "WAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "WAN"
+     },
+     {
+      "name": "LAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "LAN"
+     }
+    ],
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": false,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "WPS, Reset",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_pinbelegung": [
+   {
+    "wert": "VCC, TX, RX, GND (quadratischer Kontakt = VCC)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_baud": [
+   {
+    "wert": "115200 8N1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "mac_label": [
+   {
+    "wert": "2.4 GHz = Etikett; LAN + 1; 5 GHz + 2; WAN + 3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "Nur sysupgrade-Image: SSH in der Herstellersoftware, initramfs mit mtd-write auf die Partition linux, nach dem Neustart UBI-Volume jffs2 löschen und sysupgrade -n",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "ipq40xx/generic",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "asus_map-ac1300",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "mittel",
+    "bemerkung": "aus den verbauten Funkchips abgeleitet, nicht im Commit genannt"
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11a/n/ac",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/120b70a6e267a23cc7675703b311a62769abe334",
+    "stand": "Commit 2025-10-12",
+    "sicherheit": "mittel",
+    "bemerkung": "aus den verbauten Funkchips abgeleitet, nicht im Commit genannt"
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. "
+ }
+}

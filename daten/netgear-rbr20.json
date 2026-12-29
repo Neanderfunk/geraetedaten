@@ -1,0 +1,288 @@
+{
+ "image": "netgear-rbr20",
+ "modell": "NETGEAR Orbi Router RBR20",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+   "stand": "Commit 2025-10-23",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "ipq40xx: add support for Netgear RBR20"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "ipq40xx: add support for Netgear RBR20",
+   "text": "This device shares a lot of similarities with the LBR20 - the RBR20 just\nmisses the LTE modem and its formfactor is alot smaller. Other than that\nthe LED configuration matches other RBR devices but the RBR20 has less\nLEDs than its larger counterparts.\n\nHardware\n--------\nSOC:    Qualcomm IPQ4019\nFLASH:\t256MB (Winbond W29N02GVSIAF)\nRAM:  \t512MB (Nanya NT5CC256M16EP-EK)\nWIFI:   Qualcomm IPQ4019\n        Qualcomm Atheros QCA9886\nETH:\t1x WAN, 1x LAN\nLED:\t5 (4 RGB at top, 1 RG at back)\nBTN:\tWPS, Reset\nUART:\t115200 8N1 (dotted Pin = VCC) VCC-TX-RX-GND\n\nMAC addresses\n-------------\nLAN\tLabel MAC (stored in boarddata1 offset 0x0)\nWAN\tLAN + 1 (stored in boarddata1 offset 0x6)\n2.4G\tLAN\n5GLow\tLAN + 3 (stored in boarddata1 offset 0xc)\n5GUpper LAN + 2 (stored in boarddata1 offset 0x12)\n\nInstallation\n------------\nEither use the vendor ui upgrade method or nmrpflash to install the\nfactory image.\n\nLink: https://github.com/openwrt/openwrt/pull/20560"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "NETGEAR",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "Qualcomm IPQ4019",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_kerne": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_chips": [
+   {
+    "wert": "Qualcomm IPQ4019, Qualcomm Atheros QCA9886",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_radios": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "WPS, Reset",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_pinbelegung": [
+   {
+    "wert": "VCC, TX, RX, GND (gepunkteter Stift = VCC)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_baud": [
+   {
+    "wert": "115200 8N1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "Hersteller-Oberfläche oder nmrpflash mit dem factory-Image",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "Orbi Router RBR20",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 512,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 256,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NAND",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_chip": [
+   {
+    "wert": "Winbond W29N02GVSIAF",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_chip": [
+   {
+    "wert": "Nanya NT5CC256M16EP-EK",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports": [
+   {
+    "wert": [
+     {
+      "name": "WAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "WAN"
+     },
+     {
+      "name": "LAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "LAN"
+     }
+    ],
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": false,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "mac_label": [
+   {
+    "wert": "LAN = Etikett; WAN = LAN + 1; 2.4 GHz = LAN; 5 GHz unten = LAN + 3; 5 GHz oben = LAN + 2",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "ipq40xx/generic",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "netgear_rbr20",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "mittel",
+    "bemerkung": "aus den verbauten Funkchips abgeleitet, nicht im Commit genannt"
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11a/n/ac (zwei 5-GHz-Funkmodule)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/251d551fa6be3d367086abb8a7f6413384cc4775",
+    "stand": "Commit 2025-10-23",
+    "sicherheit": "mittel",
+    "bemerkung": "aus den verbauten Funkchips abgeleitet, nicht im Commit genannt"
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. "
+ }
+}
