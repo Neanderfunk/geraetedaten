@@ -500,7 +500,7 @@ Jeder Wert braucht eine Quelle mit Link; was keine Quelle belegt, bleibt weg.
 | Archer D50 v1 | `tp-link-archer-d50-v1` | [erfasst](daten/tp-link-archer-d50-v1.json): 83 Felder, 7 offene Fäden, teilweise |  | ath10k lowmem |
 | CPE710 v1 | `tp-link-cpe710-v1` | [erfasst](daten/tp-link-cpe710-v1.json): 86 Felder, 11 offene Fäden, teilweise | [L3](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-cpe710-v1.html) | recommended |
 | CPE710 v2 | `tp-link-cpe710-v2` | [erfasst](daten/tp-link-cpe710-v2.json): 93 Felder, 10 offene Fäden, teilweise | [L3](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-cpe710-v2.html) | recommended |
-| Deco M5 v3 | `tp-link-deco-m5-v3` | [erfasst](daten/tp-link-deco-m5-v3.json): 33 Felder, 1 offene Fäden, teilweise |  | recommended |
+| Deco M5 v3 | `tp-link-deco-m5-v3` | [erfasst](daten/tp-link-deco-m5-v3.json): 33 Felder, 2 offene Fäden, teilweise |  | recommended |
 | EAP225-Outdoor v1 | `tp-link-eap225-outdoor-v1` | [erfasst](daten/tp-link-eap225-outdoor-v1.json): 89 Felder, 8 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap225-outdoor-v1.html) | recommended |
 | EAP225-Outdoor v3 | `tp-link-eap225-outdoor-v3` | [erfasst](daten/tp-link-eap225-outdoor-v3.json): 93 Felder, 8 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap225-outdoor-v3.html) | recommended |
 | EAP225-Wall v2 | `tp-link-eap225-wall-v2` | [erfasst](daten/tp-link-eap225-wall-v2.json): 87 Felder, 6 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap225-wall-v2.html) | recommended |
