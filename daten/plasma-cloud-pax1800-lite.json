@@ -1,0 +1,383 @@
+{
+ "image": "plasma-cloud-pax1800-lite",
+ "modell": "Plasma Cloud PAX1800-Lite",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+   "stand": "Commit 2023-10-12",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "ramips: add support for Plasma Cloud PAX1800-Lite"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "ramips: add support for Plasma Cloud PAX1800-Lite",
+   "text": "Plasma Cloud PAX1800-Lite is a dual-band Wi-Fi 6 router, based on MediaTek\nMT7621A + MT79x5D platform.\n\nSpecifications:\n\n- SOC:      MT7621AT (880 MHz)\n- DRAM:     DDR3 448 MiB (Nanya NT5CC256M16DP-DI)\n- Flash:    2 MiB SPI NOR (S25FL016K) + 128 MB SPI NAND (W25N02KVZEIR)\n- Ethernet: 1x 10/100/1000 Mbps (SOC's built-in switch, with PoE+)\n- Wi-Fi:    2x2:2 2.4/5 GHz (MT7905DAN + MT7975DN)\n            (MT7905DAN doesn't support background DFS scan/BT)\n- LED:      tri-color LED for status (red, blue, green)\n- Buttons:  1x (reset)\n- Antenna:  4x internal, non-detachable omnidirectional\n- UART:     1x 4-pin (2.54 mm pitch, marked as \"3V3 G/RX GND W/TX\")\n- Power:    12 V DC/2 A (DC jack)\n\nMAC addresses:\n\nWAN:     54:9C:27:xx:xx:00 (factory 0x3fff4, device label)\n2.4 GHz: 54:9C:27:xx:xx:02 (factory 0x4, device label +2)\n5 GHz:   54:9C:27:xx:xx:08 (factory 0xa, device label +8)\n\nFlashing instructions:\n======================\n\nVarious methods can be used to install the actual image on the flash.\nTwo easy ones are:\n\nap51-flash\n----------\n\nThe tool ap51-flash (https://github.com/ap51-flash/ap51-flash) should be\nused to transfer the image to the u-boot when the device boots up.\n\ninitramfs from TFTP\n-------------------\n\nThe serial console (115200 8N1) must be used to access the u-boot shell\nduring bootup. It can then be used to first boot up the initramfs image\nfrom a TFTP server (here with the IP 192.168.1.21):\n\n    setenv serverip 192.168.1.21\n    setenv ipaddr 192.168.1.1\n    tftpboot 0x83001000 <filename-of-initramfs-kernel>.bin && bootm $fileaddr\n\nThe actual sysupgrade image can then be transferred (on the LAN port) to the\ndevice via\n\n    scp <filename-of-squashfs-sysupgrade>.bin root@192.168.1.1:/tmp/\n\nOn the device, the sysupgrade must then be started using\n\n    sysupgrade -n /tmp/<filename-of-squashfs-sysupgrade>.bin\n\nLink: https://github.com/openwrt/openwrt/pull/20152"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "Plasma Cloud",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "PAX1800-Lite",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "MediaTek MT7621AT",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_mhz": [
+   {
+    "wert": 880,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 448,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_typ": [
+   {
+    "wert": "DDR3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 128,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NAND",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_zusatz": [
+   {
+    "wert": "2 MB SPI-NOR (S25FL016K)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_chip": [
+   {
+    "wert": "Winbond W25N02KVZEIR",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_chips": [
+   {
+    "wert": "MediaTek MT7905DAN, MT7975DN",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_streams": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_streams": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_klasse": [
+   {
+    "wert": "AX1800",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "antennen_art": [
+   {
+    "wert": "intern",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "antennen_anzahl": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "antennen_charakteristik": [
+   {
+    "wert": "rund",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports": [
+   {
+    "wert": [
+     {
+      "name": "Ethernet",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "WAN"
+     }
+    ],
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 1,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": true,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "poe_eingang": [
+   {
+    "wert": "802.3at",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_buchse": [
+   {
+    "wert": "ja",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_spannung_v": [
+   {
+    "wert": 12,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_strom_a": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "Reset",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_pinbelegung": [
+   {
+    "wert": "3V3, G/RX, GND, W/TX (2,54 mm)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_baud": [
+   {
+    "wert": "115200 8N1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "mac_label": [
+   {
+    "wert": "WAN = Etikett; 2.4 GHz = Etikett + 2; 5 GHz = Etikett + 8",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "ap51-flash beim Einschalten, oder initramfs per TFTP über die serielle Konsole",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "ramips/mt7621",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "plasmacloud_pax1800-lite",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": "im Commit als \"Wi-Fi 6\" angegeben"
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11a/n/ac/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/c7c54f313425d8f05203d141d056a104ee05c512",
+    "stand": "Commit 2023-10-12",
+    "sicherheit": "hoch",
+    "bemerkung": "im Commit als \"Wi-Fi 6\" angegeben"
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. PoE im Commit als \"PoE+\" angegeben."
+ }
+}

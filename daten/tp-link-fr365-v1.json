@@ -1,0 +1,309 @@
+{
+ "image": "tp-link-fr365-v1",
+ "modell": "TP-Link Festa FR365 v1",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+   "stand": "Commit 2025-03-19",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "mediatek: filogic: add support for TP-Link Festa FR365"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "mediatek: filogic: add support for TP-Link Festa FR365",
+   "text": "Hardware\n--------\nSOC     : MediaTek MT7981B 2x A53\nRAM     : NT5AD256M16E4-JR 512MiB\nFlash   : ESMT F50L1G41LB 128MB\nETH     : 5x 1GbE (1x WAN, 4x LAN)\n          1x SFP+ (2.5 GbE)\nSwitch  : MediaTek MT7531AE\nWiFi    : MediaTek MT7976D\nButtons : Reset\nPower   : DC 12V 2A\n\nInstallation\n------------\n1. Disassemble the device\n2. Create solder bridge on R85, R86, Solder 4-pin header on J4.\n3. Connect UART console.\n4. In U-Boot shell, enter the following commands to prepare flashing\n```\nenable_phy\nextra_para set extra-para score 100\nextra_para set extra-para fwFlag good\n```\n5. Use `mtkupgrade` command to TFTP flash openwrt-mediatek-filogic-tplink_fr365-v1-squashfs-factory.bin\n6. Reboot the device\n\nLink: https://github.com/openwrt/openwrt/pull/19203"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "TP-Link",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "Festa FR365",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "hw_version": [
+   {
+    "wert": "v1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "MediaTek MT7981B",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_kerne": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 512,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_chip": [
+   {
+    "wert": "Nanya NT5AD256M16E4-JR",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 128,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NAND",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_chip": [
+   {
+    "wert": "ESMT F50L1G41LB",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_chips": [
+   {
+    "wert": "MediaTek MT7976D",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "switch": [
+   {
+    "wert": "MediaTek MT7531AE",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports": [
+   {
+    "wert": [
+     {
+      "name": "WAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "WAN"
+     },
+     {
+      "name": "LAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "LAN",
+      "anzahl": 4
+     }
+    ],
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 5,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": false,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "sfp": [
+   {
+    "wert": "1x SFP+ (2,5 Gbit/s)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_spannung_v": [
+   {
+    "wert": 12,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_strom_a": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "Reset",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_zugang": [
+   {
+    "wert": "innen erst nach Nachbestücken: Lötbrücken an R85 und R86, 4-polige Stiftleiste an J4 einlöten",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "Gehäuse öffnen, löten, serielle Konsole; im U-Boot enable_phy, extra_para (score 100, fwFlag good), dann mtkupgrade mit dem factory-Image per TFTP",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "mediatek/filogic",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "tplink_fr365-v1",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "mittel",
+    "bemerkung": "aus den verbauten Funkchips abgeleitet, nicht im Commit genannt"
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11a/n/ac/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/e507398b88322a69417de47b94942ab53dae4603",
+    "stand": "Commit 2025-03-19",
+    "sicherheit": "mittel",
+    "bemerkung": "aus den verbauten Funkchips abgeleitet, nicht im Commit genannt"
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. In Gluon wegen der Installation nur mit Löten eingeschränkt (broken)."
+ }
+}

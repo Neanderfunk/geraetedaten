@@ -53,6 +53,7 @@ Jeder Wert braucht eine Quelle mit Link; was keine Quelle belegt, bleibt weg.
 | Gerät | Image | Daten | Level | Kategorie |
 |---|---|---|---|---|
 | Lyra (MAP-AC2200) | `asus-lyra-map-ac2200` | [erfasst](daten/asus-lyra-map-ac2200.json): 98 Felder, 6 offene Fäden, teilweise |  | recommended |
+| Lyra Mini (MAP-AC1300) | `asus-lyra-mini-map-ac1300` | [erfasst](daten/asus-lyra-mini-map-ac1300.json): 25 Felder, 1 offene Fäden, teilweise |  | recommended |
 | RT-AC51U | `asus-rt-ac51u` | [erfasst](daten/asus-rt-ac51u.json): 82 Felder, 9 offene Fäden, teilweise |  | recommended |
 | RT-AC57U v1 | `asus-rt-ac57u-v1` | [erfasst](daten/asus-rt-ac57u-v1.json): 85 Felder, 7 offene Fäden, teilweise |  | recommended |
 | RT-AX52 | `asus-rt-ax52` | [erfasst](daten/asus-rt-ax52.json): 90 Felder, 7 offene Fäden, teilweise |  | recommended |
@@ -248,9 +249,11 @@ Jeder Wert braucht eine Quelle mit Link; was keine Quelle belegt, bleibt weg.
 | E8450 | `linksys-e8450-ubi` | [erfasst](daten/linksys-e8450-ubi.json): 75 Felder, 11 offene Fäden, teilweise |  | recommended |
 | EA6350 v3 | `linksys-ea6350v3` | [erfasst](daten/linksys-ea6350v3.json): 96 Felder, 8 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-ea6350v3.html) | small kernel part |
 | EA8300 | `linksys-ea8300-dallas` | [erfasst](daten/linksys-ea8300-dallas.json): 78 Felder, 10 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-ea8300-dallas.html) | recommended |
-| linksys-vlp01 | `linksys-vlp01` | [erfasst](daten/linksys-vlp01.json): 93 Felder, 12 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-vlp01.html) |  |
 | MR8300 | `linksys-mr8300-dallas` | [erfasst](daten/linksys-mr8300-dallas.json): 91 Felder, 10 offene Fäden, teilweise |  | recommended |
+| MX4200 v1 | `linksys-mx4200v1` | [erfasst](daten/linksys-mx4200v1.json): 25 Felder, 1 offene Fäden, teilweise |  | recommended |
 | MX5300 | `linksys-mx5300` | [erfasst](daten/linksys-mx5300.json): 89 Felder, 9 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-mx5300.html) | recommended |
+| MX5500 | `linksys-mx5500` | [erfasst](daten/linksys-mx5500.json): 27 Felder, 1 offene Fäden, teilweise |  | recommended |
+| Velop VLP01 | `linksys-vlp01` | [erfasst](daten/linksys-vlp01.json): 93 Felder, 12 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-vlp01.html) | recommended |
 | Velop WHW01 | `linksys-whw01` | [erfasst](daten/linksys-whw01.json): 84 Felder, 8 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-whw01.html) | recommended |
 | Velop WHW03 v1 | `linksys-whw03-velop` | [erfasst](daten/linksys-whw03-velop.json): 68 Felder, 7 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-whw03-velop.html) | recommended |
 | Velop WHW03 v2 | `linksys-whw03-v2-velop` | [erfasst](daten/linksys-whw03-v2-velop.json): 61 Felder, 8 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/linksys-whw03-v2-velop.html) | recommended |
@@ -305,7 +308,11 @@ Jeder Wert braucht eine Quelle mit Link; was keine Quelle belegt, bleibt weg.
 | EX6150 v2 | `netgear-ex6150v2` | [erfasst](daten/netgear-ex6150v2.json): 82 Felder, 9 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-ex6150v2.html) | recommended |
 | Orbi Pro SRR60 | `netgear-srr60` | [erfasst](daten/netgear-srr60.json): 92 Felder, 7 offene Fäden, teilweise | [L5](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-srr60.html) | recommended |
 | Orbi Pro SRS60 | `netgear-srs60` | [erfasst](daten/netgear-srs60.json): 81 Felder, 9 offene Fäden, teilweise | [L5](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-srs60.html) | recommended |
+| Orbi RBR20 | `netgear-rbr20` | [erfasst](daten/netgear-rbr20.json): 24 Felder, 1 offene Fäden, teilweise |  | recommended |
+| Orbi RBR40 v1 | `netgear-rbr40` | [erfasst](daten/netgear-rbr40.json): 26 Felder, 1 offene Fäden, teilweise |  | recommended |
 | Orbi RBR50 | `netgear-rbr50` | [erfasst](daten/netgear-rbr50.json): 82 Felder, 9 offene Fäden, teilweise | [L5](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-rbr50.html) | recommended |
+| Orbi RBS20 | `netgear-rbs20` | [erfasst](daten/netgear-rbs20.json): 24 Felder, 1 offene Fäden, teilweise |  | recommended |
+| Orbi RBS40 v1 | `netgear-rbs40` | [erfasst](daten/netgear-rbs40.json): 26 Felder, 1 offene Fäden, teilweise |  | recommended |
 | Orbi RBS50 | `netgear-rbs50` | [erfasst](daten/netgear-rbs50.json): 77 Felder, 7 offene Fäden, teilweise | [L5](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-rbs50.html) | recommended |
 | R6020 | `netgear-r6020` | [erfasst](daten/netgear-r6020.json): 78 Felder, 8 offene Fäden, teilweise | [L5](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-r6020.html) | recommended |
 | R6120 | `netgear-r6120` | [erfasst](daten/netgear-r6120.json): 93 Felder, 9 offene Fäden, teilweise | [L5](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-r6120.html) | recommended |
@@ -317,6 +324,8 @@ Jeder Wert braucht eine Quelle mit Link; was keine Quelle belegt, bleibt weg.
 | WAX206 | `netgear-wax206` | [erfasst](daten/netgear-wax206.json): 81 Felder, 7 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-wax206.html) | recommended |
 | WAX218 | `netgear-wax218` | [erfasst](daten/netgear-wax218.json): 82 Felder, 8 offene Fäden, teilweise |  | recommended |
 | WAX220 | `netgear-wax220` | [erfasst](daten/netgear-wax220.json): 97 Felder, 6 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-wax220.html) | recommended |
+| WAX610 | `netgear-wax610` | [erfasst](daten/netgear-wax610.json): 22 Felder, 1 offene Fäden, teilweise |  | recommended |
+| WAX610Y | `netgear-wax610y` | [erfasst](daten/netgear-wax610y.json): 22 Felder, 1 offene Fäden, teilweise |  | recommended |
 | WNDR3700 v1 | `netgear-wndr3700` | [erfasst](daten/netgear-wndr3700.json): 92 Felder, 7 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-wndr3700.html) | recommended |
 | WNDR3700 v2 | `netgear-wndr3700-v2` | [erfasst](daten/netgear-wndr3700-v2.json): 91 Felder, 7 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-wndr3700-v2.html) | recommended |
 | WNDR3700 v4 | `netgear-wndr3700-v4` | [erfasst](daten/netgear-wndr3700-v4.json): 89 Felder, 8 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/netgear-wndr3700-v4.html) | recommended |
@@ -403,6 +412,7 @@ Jeder Wert braucht eine Quelle mit Link; was keine Quelle belegt, bleibt weg.
 | PA2200 | `plasma-cloud-pa2200` | [erfasst](daten/plasma-cloud-pa2200.json): 83 Felder, 7 offene Fäden, teilweise |  | recommended |
 | PA300 | `plasma-cloud-pa300` | [erfasst](daten/plasma-cloud-pa300.json): 58 Felder, 7 offene Fäden, teilweise |  | recommended |
 | PA300E | `plasma-cloud-pa300e` | [erfasst](daten/plasma-cloud-pa300e.json): 70 Felder, 7 offene Fäden, teilweise |  | recommended |
+| PAX1800-Lite | `plasma-cloud-pax1800-lite` | [erfasst](daten/plasma-cloud-pax1800-lite.json): 34 Felder, 1 offene Fäden, teilweise |  | recommended |
 
 ## Raspberry Pi Foundation
 
@@ -490,12 +500,15 @@ Jeder Wert braucht eine Quelle mit Link; was keine Quelle belegt, bleibt weg.
 | Archer D50 v1 | `tp-link-archer-d50-v1` | [erfasst](daten/tp-link-archer-d50-v1.json): 83 Felder, 7 offene Fäden, teilweise |  | ath10k lowmem |
 | CPE710 v1 | `tp-link-cpe710-v1` | [erfasst](daten/tp-link-cpe710-v1.json): 86 Felder, 11 offene Fäden, teilweise | [L3](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-cpe710-v1.html) | recommended |
 | CPE710 v2 | `tp-link-cpe710-v2` | [erfasst](daten/tp-link-cpe710-v2.json): 93 Felder, 10 offene Fäden, teilweise | [L3](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-cpe710-v2.html) | recommended |
+| Deco M5 v3 | `tp-link-deco-m5-v3` | [erfasst](daten/tp-link-deco-m5-v3.json): 33 Felder, 1 offene Fäden, teilweise |  | recommended |
 | EAP225-Outdoor v1 | `tp-link-eap225-outdoor-v1` | [erfasst](daten/tp-link-eap225-outdoor-v1.json): 89 Felder, 8 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap225-outdoor-v1.html) | recommended |
 | EAP225-Outdoor v3 | `tp-link-eap225-outdoor-v3` | [erfasst](daten/tp-link-eap225-outdoor-v3.json): 93 Felder, 8 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap225-outdoor-v3.html) | recommended |
 | EAP225-Wall v2 | `tp-link-eap225-wall-v2` | [erfasst](daten/tp-link-eap225-wall-v2.json): 87 Felder, 6 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap225-wall-v2.html) | recommended |
 | EAP613 v1 | `tp-link-eap613-v1` | [erfasst](daten/tp-link-eap613-v1.json): 84 Felder, 7 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap613-v1.html) | recommended |
 | EAP615-Wall v1 | `tp-link-eap615-wall-v1` | [erfasst](daten/tp-link-eap615-wall-v1.json): 97 Felder, 7 offene Fäden, teilweise | [L4](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-eap615-wall-v1.html) | recommended |
 | EAP620 HD v1 | `tp-link-eap620-hd-v1` | [erfasst](daten/tp-link-eap620-hd-v1.json): 84 Felder, 10 offene Fäden, teilweise |  | recommended |
+| Festa F52-Outdoor v1 | `tp-link-f52-outdoor-v1` | [erfasst](daten/tp-link-f52-outdoor-v1.json): 27 Felder, 1 offene Fäden, teilweise |  | recommended |
+| Festa FR365 v1 | `tp-link-fr365-v1` | [erfasst](daten/tp-link-fr365-v1.json): 26 Felder, 1 offene Fäden, teilweise |  | recommended |
 | RE200 v2 | `tp-link-re200-v2` | [erfasst](daten/tp-link-re200-v2.json): 83 Felder, 7 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-re200-v2.html) | recommended |
 | RE200 v3 | `tp-link-re200-v3` | [erfasst](daten/tp-link-re200-v3.json): 84 Felder, 8 offene Fäden, fertig | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-re200-v3.html) | recommended |
 | RE200 v4 | `tp-link-re200-v4` | [erfasst](daten/tp-link-re200-v4.json): 90 Felder, 8 offene Fäden, teilweise | [L0.1](https://routersoftware.neanderfunk.de/anleitungen/de/tp-link-re200-v4.html) | recommended |

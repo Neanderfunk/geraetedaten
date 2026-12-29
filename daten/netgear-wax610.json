@@ -1,0 +1,263 @@
+{
+ "image": "netgear-wax610",
+ "modell": "NETGEAR WAX610",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+   "stand": "Commit 2025-04-02",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "qualcommax: ipq60xx: add support for Netgear WAX610 and WAX610Y"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "qualcommax: ipq60xx: add support for Netgear WAX610 and WAX610Y",
+   "text": "Netgear WAX610 / WAX610Y is a 802.11ax AP claiming AX1800 support.\n\nSpecifications:\n---------------\n* CPU: Qualcomm IPQ6018 Quad core Cortex-A53\n* RAM: 512MB\n* Storage: Winbond W29N01HZBINF 128MB NAND\n* Ethernet:\n  * 2.5GbE RJ45 port with PoE input\n* WLAN:\n  * 2.4GHz/5GHz\n* LEDs:\n  * Power: Dual-color LED (Green / Orange), Single-color LED (Blue)\n  * Ethernet: Dual-color LED (Green / Orange)\n  * 2.4Ghz WiFi: 2x Single-color LED (Blue, Green)\n  * 5Ghz WiFi: 2x Single-color LED (Blue, Green)\n* Buttons:\n  * 1x Reset\n* UART: 4-pin populated header\n  * Pinout 1 - VCC, 2 - GND, 3 - TX, 4 - RX\n\nInstallation:\n=============\n\nWeb UI method\n-------------\n\nSet up the device using the stock web UI in local management mode.\n\nDownload the ui-factory.tar image.\n * Enter the Management tab\n * Select Maintenance->Upgrade->Firmware Upgrade\n * Ensure the \"Upgrade Options\" field has \"Local\" selected\n * Click \"Browse File\" and select the image\n * Click \"Upgrade\" (NOT \"Upgrade Now\") at the bottom of the page\n\nThe device will install the image but reboot back into the vendor\nfirmware. Return the to Firmware Upgrade page as above and select\n\"Boot up Backup Firmware\". The device should reboot into OpenWRT.\n\nTFTP method\n-----------\n\nTo flash via tftp, first place the initramfs image on the TFTP server.\n\n    setenv serverip <ip of tftp server>\n    setenv ipaddr <ip in same subnet as tftp server>\n    tftpboot netgear_wax610-initramfs-uImage.itb\n    bootm\n\nThis should boot OpenWRT. Once booted, flash the sysupgrade.bin image\nusing either luci or the command line.\n\nLink: https://github.com/openwrt/openwrt/pull/18377"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "NETGEAR",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "WAX610",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "Qualcomm IPQ6018",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_kerne": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 512,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 128,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NAND",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_chip": [
+   {
+    "wert": "Winbond W29N01HZBINF",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11a/n/ac/ax",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_klasse": [
+   {
+    "wert": "AX1800",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports": [
+   {
+    "wert": [
+     {
+      "name": "LAN/PoE",
+      "geschwindigkeit_mbit": 2500,
+      "rolle": "LAN"
+     }
+    ],
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 1,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": true,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "poe_eingang": [
+   {
+    "wert": "ja (Norm in der Quelle nicht genannt)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "Reset",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_zugang": [
+   {
+    "wert": "innen Stiftleiste (4-polig, bestückt)",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_pinbelegung": [
+   {
+    "wert": "1 VCC, 2 GND, 3 TX, 4 RX",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "Hersteller-Oberfläche im lokalen Modus: Management, Maintenance, Upgrade, Firmware Upgrade, „Local“, ui-factory.tar; das Gerät startet noch einmal die Herstellersoftware, danach dort „Boot up Backup Firmware“ wählen",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "qualcommax/ipq60xx",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "netgear_wax610",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/a0c1c9df9746c559bcc855b5dc01c492658d8e73",
+    "stand": "Commit 2025-04-02",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. "
+ }
+}

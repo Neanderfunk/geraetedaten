@@ -1,0 +1,378 @@
+{
+ "image": "tp-link-deco-m5-v3",
+ "modell": "TP-Link Deco M5 v3",
+ "quellen": {
+  "openwrt_git": {
+   "url": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+   "stand": "Commit 2025-01-08",
+   "abgerufen": "2026-12-29",
+   "bemerkung": "ipq40xx: add support for TP-Link Deco-M5"
+  },
+  "gluon": {
+   "url": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+   "stand": "Gluon v2026.1.x, Dezember 2026",
+   "abgerufen": "2026-12-29"
+  }
+ },
+ "roh": {
+  "openwrt_git": {
+   "titel": "ipq40xx: add support for TP-Link Deco-M5",
+   "text": "Specifications\n--------------\n- SoC          : Qualcomm IPQ4019\n- RAM          : 256 MiB DDR3-1600 (NT5CC128M16IP)\n- Flash        : 32 MiB SPI NOR\n  - V1, V2     : GigaDevice GD25Q256C\n  - V3         : Winbond W25Q256FV, Micron N25Q128A11\n  - V320       : EON EN25QH256, XMC XM25QH256BK (with patch included)\n- WLAN         : IPQ4019 On-chip\n  - 2.4 GHz    : 2x2 MIMO 802.11b/g/n\n  - 5 GHz      : 2x2 MIMO 802.11n/ac\n- Ethernet     : QCA8072 10/100/1000BASE-T 1x WAN; 1x LAN\n- UART         : 3v3 115200n, use pins under heatsink\n- Buttons      : 1x Reset\n- LEDs         : 1x Combined RGB LED\n  - V1         : Driven by LP5521 channels (Channel 0, 1, 2?)\n  - V3, V320   : Driven by GPIO Pins (Pin 28, 32, 35 Active Low)\n- Bluetooth    :\n  - V1, V2, V3 : CSR8811\n  - V320       : AC6368A/B\n- Power        : DC 12V @ 1.2A\n- FCC ID       :\n  - V1         : TE7M5\n  - V3         : TE7M5V3\n  - V320       : TE7M5V32, 2AXJ4M5V3, 2BCGWM5V3\n- TFTP ID      :\n  - Client     : 192.168.0.66\n  - Router     : 192.168.0.11\n\nMAC Addresses\n-------------\nLabel   : OPAQUE partition @ 0x0008\nLAN     : Label\nWAN     : Label + 1\nWLAN 2G : Label + 2\nWLAN 5G : Label + 3\n\nInstallation\n------------\n1. Install TFTP server software\n2. Rename the factory image to 'M5v1_tp_recovery.bin' and copy it into\n   the TFTP folder\n3. Connect an interface configured to 192.168.0.66/24 to the LAN port\n   - Note: The LAN port is the ethernet port that is furthest away from\n     the power plug\n4. Press the 'reset' button down before powering up the device, holding\n   for at least 10 seconds\n5. Router should download the factory image, install it, and then reboot\n6. Router will start up with address 192.168.1.1\n\nKnown Issues\n------------\n- Some devices (including some V1 and V2 devices) may have flash chips\n  that are not detected, supported by, or have broken SFDP support\n\nLink: https://github.com/openwrt/openwrt/pull/17537\n(cherry picked from commit c60be6e983d95c971dc5659afb882eaeac9d01ca)\n\n[Backport: relocate DTS files to files-6.12/arch/arm/boot/dts/qcom/\nto match the openwrt-25.12 layout.]\nLink: https://github.com/openwrt/openwrt/pull/25511"
+  }
+ },
+ "felder": {
+  "hersteller": [
+   {
+    "wert": "TP-Link",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "modell_name": [
+   {
+    "wert": "Deco M5",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "hw_version": [
+   {
+    "wert": "v3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "fcc_id": [
+   {
+    "wert": "TE7M5V3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "soc": [
+   {
+    "wert": "Qualcomm IPQ4019",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "cpu_kerne": [
+   {
+    "wert": 4,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_mb": [
+   {
+    "wert": 256,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_typ": [
+   {
+    "wert": "DDR3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ram_chip": [
+   {
+    "wert": "Nanya NT5CC128M16IP",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_mb": [
+   {
+    "wert": 32,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_typ": [
+   {
+    "wert": "NOR",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "flash_chip": [
+   {
+    "wert": "Winbond W25Q256FV, Micron N25Q128A11",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_chips": [
+   {
+    "wert": "Qualcomm IPQ4019",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_standard": [
+   {
+    "wert": "802.11b/g/n",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_24_streams": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_standard": [
+   {
+    "wert": "802.11n/ac",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "wlan_5_streams": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "bluetooth": [
+   {
+    "wert": "CSR8811",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports": [
+   {
+    "wert": [
+     {
+      "name": "WAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "WAN"
+     },
+     {
+      "name": "LAN",
+      "geschwindigkeit_mbit": 1000,
+      "rolle": "LAN"
+     }
+    ],
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "ports_anzahl": [
+   {
+    "wert": 2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "nur_eine_buchse": [
+   {
+    "wert": false,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_spannung_v": [
+   {
+    "wert": 12,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "dc_strom_a": [
+   {
+    "wert": 1.2,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "knoepfe": [
+   {
+    "wert": "Reset",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_pegel_v": [
+   {
+    "wert": 3.3,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_hinweis": [
+   {
+    "wert": "Kontakte unter dem Kühlkörper",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "seriell_baud": [
+   {
+    "wert": 115200,
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "mac_label": [
+   {
+    "wert": "LAN = Etikett; WAN + 1; 2.4 GHz + 2; 5 GHz + 3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "installation": [
+   {
+    "wert": "TFTP-Recovery: factory-Image als M5v1_tp_recovery.bin, PC 192.168.0.66/24 am LAN-Port (am weitesten vom Netzanschluss entfernt), Reset beim Einschalten mindestens 10 s halten",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "bekannte_probleme": [
+   {
+    "wert": "Bei einzelnen Geräten werden Flash-Chips nicht erkannt oder nicht unterstützt",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/081ea0bddbf0ad97f4e587f82eb2b67b1aa44718",
+    "stand": "Commit 2026-10-22",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_target": [
+   {
+    "wert": "ipq40xx/generic",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "openwrt_profil": [
+   {
+    "wert": "tplink_deco-m5-v3",
+    "quelle": "openwrt_git",
+    "beleg": "https://github.com/openwrt/openwrt/commit/30ab457be5dcf693eac234856a9db393fa2be9eb",
+    "stand": "Commit 2025-01-08",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ],
+  "gluon_support": [
+   {
+    "wert": "ja, ab v2026.1",
+    "quelle": "gluon",
+    "beleg": "https://github.com/freifunk-gluon/gluon/tree/v2026.1.x/targets",
+    "stand": "Gluon v2026.1.x, Dezember 2026",
+    "sicherheit": "hoch",
+    "bemerkung": ""
+   }
+  ]
+ },
+ "offene_faeden": [
+  {
+   "url": "https://openwrt.org/toh/start",
+   "kategorie": "alle",
+   "grund": "Table of Hardware, DeviWiki, FCC, Datenblatt und Geizhals noch nicht ausgewertet"
+  }
+ ],
+ "lauf": {
+  "datum": "2026-12-29",
+  "status": "teilweise",
+  "notiz": "Erstanlage nur aus dem OpenWrt-Commit. "
+ }
+}
