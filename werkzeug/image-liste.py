@@ -10,8 +10,10 @@ Liest die Verzeichnisse sysupgrade/ und factory/ unter
 https://download.ffnef.de/firmware/<zweig>/<domain>/ (Vorgabe 21_dias; alle
 Domains bauen dieselbe Geraeteliste) und schreibt die Namen sortiert nach
 quellen/images-<zweig>-<datum>.txt. Dateinamen sehen so aus:
-gluon-nef-<domain>-<version>-<geraet>-sysupgrade.bin; "-bootloader" bleibt
-Teil des Namens (eigenes Image), wie in der bisherigen Liste.
+gluon-nef-<domain>-<version>-<geraet>-sysupgrade.bin, seit der
+Multidomain-Firmware gluon-ffnef-<version>-<geraet>-sysupgrade.bin
+(factory ohne Zusatz "-factory"); "-bootloader" bleibt Teil des Namens
+(eigenes Image), wie in der bisherigen Liste.
 """
 import datetime, os, re, sys, urllib.parse, urllib.request
 
@@ -25,7 +27,7 @@ def main():
     zweig = sys.argv[1]
     domain = sys.argv[2] if len(sys.argv) > 2 else "21_dias"
     namen, version = set(), set()
-    muster = re.compile(r"gluon-nef-%s-([0-9A-Za-z.+~]+)-(.+?)-(sysupgrade|factory)(\.[A-Za-z0-9.]+)?$" % re.escape(domain))
+    muster = re.compile(r"gluon-(?:nef-%s|ffnef)-([0-9A-Za-z+~]+(?:\.[0-9A-Za-z+~]+)*)-(.+?)(?:-(?:sysupgrade|factory))?(?:\.(?:bin|img|itb|tar|trx|chk|ubi|vmdk|vdi|dlf|rom|fit|gz|xz|zip)(?:\.gz)?)?$" % re.escape(domain))
     if zweig.startswith("http"):
         # Lauf auf imageslive (Buildsystem): .../images-<epoch>/<domain>/<domain>/ -
         # nur sysupgrade/, die Factory-Dateien tragen dort kein "-factory" im Namen.
