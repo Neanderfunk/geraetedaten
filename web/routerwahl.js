@@ -192,22 +192,24 @@
       .then(function (d) { fertig(d); }, function () { fertig(null); });
   }
 
-  /* Image-Name -> Hersteller, Modell, Version fuer ?q= im Selector. */
+  /* Image-Name -> Hersteller, Modell, Version fuer ?q= im Selector. Ein
+     genauer Treffer gewinnt, sonst der laengste passende Anfang: sonst
+     landet edgerouter-x-sfp beim edgerouter-x (30.12.2026). */
   function selectorOrt(image) {
     var vm = (window.config && window.config.vendormodels) || {};
+    var bester = null;
+    function pruefe(name, v, m, rev) {
+      var genau = image === name;
+      if (!genau && image.indexOf(name + '-') !== 0) return;
+      if (bester && bester.basis.length >= name.length) return;
+      bester = { vendor: v, model: m, rev: genau ? rev : image.slice(name.length + 1), basis: name };
+    }
     for (var kat in vm) for (var v in vm[kat]) for (var m in vm[kat][v]) {
       var x = vm[kat][v][m];
-      if (typeof x === 'string') {
-        if (image === x) return { vendor: v, model: m, rev: '', basis: x };
-        if (image.indexOf(x + '-') === 0) return { vendor: v, model: m, rev: image.slice(x.length + 1), basis: x };
-      } else {
-        for (var img in x) {
-          if (image === img) return { vendor: v, model: m, rev: x[img] || '', basis: img };
-          if (image.indexOf(img + '-') === 0) return { vendor: v, model: m, rev: image.slice(img.length + 1), basis: img };
-        }
-      }
+      if (typeof x === 'string') pruefe(x, v, m, '');
+      else for (var img in x) pruefe(img, v, m, x[img] === '--ignore--' ? '' : x[img] || '');
     }
-    return null;
+    return bester;
   }
 
   function q(o) {
